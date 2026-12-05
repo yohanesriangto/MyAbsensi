@@ -33,7 +33,7 @@ https://github.com/user-attachments/assets/b00fe6d6-712c-47cf-a485-914e511193c9
 | Frontend          | React, TypeScript, Vite, Tailwind CSS |
 | Backend           | NestJS, TypeScript                    |
 | Architecture      | API Gateway, TCP Microservices        |
-| Database          | MySQL, TypeORM                        |
+| Database          | MySQL                                 |
 | Authentication    | JWT, Passport.js, bcrypt              |
 | Camera            | React Webcam                          |
 | Maps              | Leaflet, OpenStreetMap                |
