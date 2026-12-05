@@ -1,5 +1,13 @@
 # myabsensi — Employee Attendance System
 
+## Application Demo.
+
+
+https://github.com/user-attachments/assets/b00fe6d6-712c-47cf-a485-914e511193c9
+
+
+
+
 ## Features
 
 ### Employee
