@@ -101,39 +101,6 @@ Copy-Item .env.example .env
 npm run dev
 ```
 
-## Services
-
-| Service            | Port |
-| ------------------ | ---- |
-| Frontend           | 5173 |
-| API Gateway        | 3000 |
-| Auth Service       | 3001 |
-| Employee Service   | 3002 |
-| Attendance Service | 3003 |
-| MySQL              | 3306 |
-
-## Demo Accounts
-
-| Role     | Employee ID | Email               |
-| -------- | ----------- | ------------------- |
-| HRD      | HRD001      | hrd@worktrack.test  |
-| Employee | EMP001      | budi@worktrack.test |
-| Employee | EMP002      | andi@worktrack.test |
-| Employee | EMP003      | siti@worktrack.test |
-
-Demo passwords are configured in `backend/.env` before running the seeder.
-
-```env
-SEED_HRD_PASSWORD=HrdDemo123!
-SEED_EMPLOYEE_PASSWORD=EmployeeDemo123!
-```
-
-## Application & API Documentation
-
-- Application: http://localhost:5173
-- REST API: http://localhost:3000/api
-- Swagger: http://localhost:3000/api/docs
-
 ## Notes
 
 - Attendance is limited to one check-in per day.
